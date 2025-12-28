@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "APPLE_TEAM_ID_QUE_AINDA_NÃO_TEMOS.com.MARSLPS.Challengers",
+        "paths": [ "/waiting_room", "/waiting_room/*" ]
+      }
+    ]
+  }
+}

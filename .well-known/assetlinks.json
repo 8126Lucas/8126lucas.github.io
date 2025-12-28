@@ -1,0 +1,11 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.MARSLPS.Challengers",
+      "sha256_cert_fingerprints":
+      ["57:F7:CD:7E:F3:C7:B8:F0:3E:42:98:38:F4:05:CC:BD:0F:2F:44:E2:BA:5A:B0:DF:EF:D1:D8:6E:A9:DB:18:42"]
+    }
+  }
+]
